@@ -6,7 +6,7 @@ Alternative: if you just want to run the server locally without worrying about t
 
 ### Automatic Installation
 
-If you're on a Debian or RHEL -based machine, you can simply run [this script](https://gitlab.com/WalrusNetwork/minecraft/walrus/-/raw/master/newdev.sh) as root and it'll perform everything you'd have to manually do below, creating an environment through a "walrus" user.
+If you're on a Debian or RHEL -based machine, you can simply run [this script](https://github.com/WalrusNetwork/Tusk/blob/master/newdev.sh) (WARNING: it needs updating since we migrated everything onto the GitHub -- some links will not be working) as root and it'll perform everything you'd have to manually do below, creating an environment through a "walrus" user.
 
 `chmod +x newdev.sh && ./newdev.sh`
 
